@@ -23,7 +23,7 @@ const users = [
   { id: "8", name: "abc", email: "abc@example.com" },
 ];
 
-// Resolvers
+
 const root = {
   hello: () => "Hello, GraphQL!",
 
@@ -34,7 +34,7 @@ const root = {
 
 const app = express();
 
-// GraphQL endpoint
+
 app.use(
   "/graphql",
   graphqlHTTP({
