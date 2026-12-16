@@ -5,7 +5,7 @@ const server = http.createServer((req, res) => {
     
     res.statusCode = 200;
 
-    // Headers
+    
     res.setHeader('Content-Type', 'text/plain');
 
     
