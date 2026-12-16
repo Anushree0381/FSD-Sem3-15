@@ -3,7 +3,7 @@ const express = require("express");
 const { graphqlHTTP } = require("express-graphql");
 const { buildSchema } = require("graphql");
 
-// GraphQL schema
+
 const schema = buildSchema(`
   type User {
     id: ID!
@@ -44,7 +44,7 @@ app.use(
   })
 );
 
-// Start server
+
 app.listen(4000, () => {
   console.log("GraphQL API running at http://localhost:4000/graphql");
 });
