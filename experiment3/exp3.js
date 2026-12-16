@@ -2,7 +2,7 @@ const http = require('http');
 
 const server = http.createServer((req, res) => {
 
-    // Status code
+    
     res.statusCode = 200;
 
     // Headers
