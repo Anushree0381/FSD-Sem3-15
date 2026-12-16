@@ -1,11 +1,11 @@
 const fs = require('fs');
 
-// CREATE
+
 fs.writeFileSync('student.txt', 'Name: Disha\nAge: 18');
 
 console.log("File created successfully.");
 
-// READ
+
 let data = fs.readFileSync('student.txt', 'utf8');
 
 console.log("\nFile Content:");
