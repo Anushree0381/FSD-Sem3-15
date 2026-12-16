@@ -2,7 +2,7 @@ const EventEmitter = require('events');
 
 const button = new EventEmitter();
 
-// Click event
+
 button.on('click', () => {
     console.log("Button was clicked!");
 });
