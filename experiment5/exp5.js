@@ -23,7 +23,7 @@ app.get("/users", (req, res) => {
     res.status(200).json(users);
 });
 
-// GET - Retrieve a single user
+
 app.get("/users/:id", (req, res) => {
     const id = parseInt(req.params.id);
 
@@ -38,7 +38,7 @@ app.get("/users/:id", (req, res) => {
     res.status(200).json(user);
 });
 
-// POST - Add a new user
+
 app.post("/users", (req, res) => {
     const newUser = {
         id: users.length + 1,
@@ -54,7 +54,7 @@ app.post("/users", (req, res) => {
     });
 });
 
-// PUT - Update an existing user
+
 app.put("/users/:id", (req, res) => {
     const id = parseInt(req.params.id);
 
