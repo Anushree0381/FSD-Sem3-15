@@ -22,7 +22,7 @@ data = fs.readFileSync('student.txt', 'utf8');
 console.log("\nUpdated File Content:");
 console.log(data);
 
-// DELETE
+
 fs.unlinkSync('student.txt');
 
 console.log("\nFile deleted successfully.");
