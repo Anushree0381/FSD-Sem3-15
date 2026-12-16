@@ -1,9 +1,7 @@
 // Q=>Write a Node.js program to create a basic HTTP server that handles different URL routes.
 // The server should:
 // Display" home page" when the user visits/.
-// Display "about page"when the user visits/about.
-// Return a 404 status code and display "Page not found" for any invalid URL.
-// Provide a link to return to the Home Page on the 404 page.
+
 // Run the server on port 3000.
 
 const http = require("http");
