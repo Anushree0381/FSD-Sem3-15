@@ -4,7 +4,7 @@ const app = express();
 
 app.use(express.json());
 
-// Sample data
+
 let users = [
     {
         id: 1,
@@ -18,7 +18,7 @@ let users = [
     }
 ];
 
-// GET - Retrieve all users
+
 app.get("/users", (req, res) => {
     res.status(200).json(users);
 });
