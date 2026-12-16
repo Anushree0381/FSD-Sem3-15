@@ -11,6 +11,6 @@ button.on('mouseover', () => {
     console.log("Mouse is over the button!");
 });
 
-// Trigger events
+
 button.emit('click');
 button.emit('mouseover');
