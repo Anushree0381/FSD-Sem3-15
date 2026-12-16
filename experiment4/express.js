@@ -17,13 +17,13 @@ const schema = buildSchema(`
   }
 `);
 
-// Sample data
+
 const users = [
   { id: "7", name: "ayz", email: "ayz@example.com" },
   { id: "8", name: "abc", email: "abc@example.com" },
 ];
 
-// Resolvers
+
 const root = {
   hello: () => "Hello, GraphQL!",
 
